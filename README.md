@@ -1,5 +1,5 @@
 # 💫 About Me:
-🛠️ Working on:<br>Small C++/Java projects.<br><br>🌱 Learning:<br>C++, Game-Dev, Linux and Networking<br><br>I ❤️ gaming and owl's!!!
+🛠️ Working on:<br>Small C++/Java projects.<br>
 
 
 ## 🌐 Socials:
